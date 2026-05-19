@@ -1,0 +1,27 @@
+Question 1. A linear function has a slope of 3 and passes through the point (0, 2). Which equation represents the function?
+A. y = 3x + 2
+B. y = 2x + 3
+C. y = 3x - 2
+D. y = x + 5
+Answer: 1 A
+
+Question 2. A survey table shows that 45 out of 150 students prefer digital textbooks. What percent of the students prefer digital textbooks?
+A. 15%
+B. 25%
+C. 30%
+D. 45%
+Answer: 2 C
+
+Question 3. In the passage, the author's main claim is that public libraries remain valuable because they provide access to shared resources. Which choice best states the claim?
+A. Libraries are expensive to maintain.
+B. Libraries provide access to shared resources.
+C. Libraries should replace schools.
+D. Libraries mostly store old books.
+Answer: 3 B
+
+Question 4. A right triangle has legs with lengths 6 and 8. What is the length of the hypotenuse?
+A. 10
+B. 12
+C. 14
+D. 48
+Answer: 4 A

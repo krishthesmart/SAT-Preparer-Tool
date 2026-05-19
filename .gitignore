@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+data/papers/.sat_agent_cache.json
+data/papers/official-college-board/
+data/papers/uploads/
+data/web_static/generated/
+web_static/generated/

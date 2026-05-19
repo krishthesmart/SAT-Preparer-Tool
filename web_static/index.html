@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SAT Practice Agent</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <aside class="sidebar" aria-label="Paper library">
+        <div class="brand">
+          <div class="mark">S</div>
+          <div>
+            <h1>SAT Practice Agent</h1>
+            <p>Past paper reader and topic scorer</p>
+          </div>
+        </div>
+
+        <section class="summary-strip" aria-label="Loaded content summary">
+          <div>
+            <strong id="paperCount">0</strong>
+            <span>Papers</span>
+          </div>
+          <div>
+            <strong id="questionCount">0</strong>
+            <span>Questions</span>
+          </div>
+        </section>
+
+        <section>
+          <div class="section-title">
+            <h2>Loaded Papers</h2>
+            <button id="reloadBtn" class="icon-button" type="button" title="Reload papers">↻</button>
+          </div>
+          <form id="uploadForm" class="upload-box">
+            <input id="paperUpload" class="visually-hidden" type="file" accept=".pdf,.txt,.md" multiple />
+            <label class="file-picker" for="paperUpload">
+              Add SAT papers
+            </label>
+            <button id="fetchOfficialBtn" class="fetch-button" type="button">Fetch official SAT papers</button>
+            <p>Upload PDF, TXT, or MD files. They are saved into data/papers/uploads.</p>
+          </form>
+          <div id="paperList" class="paper-list"></div>
+        </section>
+      </aside>
+
+      <section class="workspace">
+        <header class="topbar">
+          <div>
+            <h2>SAT Prep Dashboard</h2>
+            <p id="sessionMeta">Choose a topic and start a quiz.</p>
+          </div>
+          <div class="status-dot" id="statusDot">Ready</div>
+        </header>
+
+        <section class="prep-dashboard" aria-label="SAT preparation dashboard">
+          <div class="prep-card primary">
+            <span>Readiness</span>
+            <strong id="readinessScore">--</strong>
+            <p id="readinessMeta">Complete a practice block to start tracking.</p>
+          </div>
+          <div class="prep-card">
+            <span>Practice Done</span>
+            <strong id="answeredTotal">0</strong>
+            <p>Answered questions</p>
+          </div>
+          <div class="prep-card">
+            <span>Recommended Next</span>
+            <strong id="recommendedTopic">Start mixed</strong>
+            <button id="practiceRecommendedBtn" type="button">Practice</button>
+          </div>
+        </section>
+
+        <section class="mastery-panel" aria-label="Topic mastery">
+          <div class="section-title">
+            <h2>Topic Mastery</h2>
+            <button id="resetProgressBtn" class="text-button" type="button">Reset progress</button>
+          </div>
+          <div id="masteryList" class="mastery-list"></div>
+        </section>
+
+        <section class="controls" aria-label="Quiz controls">
+          <label>
+            Topic
+            <select id="topicSelect">
+              <option value="">All topics</option>
+            </select>
+          </label>
+          <label>
+            Questions per topic
+            <input id="countInput" type="number" min="1" value="20" />
+          </label>
+          <label class="check-row">
+            <input id="allInput" type="checkbox" />
+            Use every question in 20-question topic blocks
+          </label>
+          <button id="startBtn" type="button">Start Quiz</button>
+        </section>
+
+        <section class="question-panel" id="questionPanel">
+          <div class="empty-state" id="emptyState">
+            <h3>Add the previous SAT papers you want to practice from, then start.</h3>
+            <p>The library currently shows the files available on this machine. Upload more released SAT papers or copy them into data/papers, then reload.</p>
+          </div>
+
+          <div class="question-card hidden" id="questionCard">
+            <div class="question-head">
+              <span id="progressText">Question 1 of 1</span>
+              <span id="topicBadge">Topic</span>
+            </div>
+            <p id="sourceText" class="source-text"></p>
+            <figure id="questionFigure" class="question-figure hidden">
+              <img id="questionImage" alt="Source page visual for this SAT question" />
+            </figure>
+            <h3 id="promptText"></h3>
+            <div id="choices" class="choices"></div>
+            <div id="feedback" class="feedback hidden"></div>
+          </div>
+
+          <div class="score-card hidden" id="scoreCard">
+            <div class="score-head">
+              <h3 id="scoreTitle">Topic Scores</h3>
+              <div class="score-actions">
+                <button id="continueBtn" class="hidden" type="button">Continue</button>
+                <button id="newQuizBtn" type="button">New Quiz</button>
+              </div>
+            </div>
+            <div id="scoreList" class="score-list"></div>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

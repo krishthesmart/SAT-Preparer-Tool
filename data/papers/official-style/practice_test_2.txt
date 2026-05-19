@@ -1,0 +1,55 @@
+Question 1. The function f is defined by f(x) = x^2 + 4x + 4. Which equivalent form shows the vertex of the graph?
+A. f(x) = (x + 2)^2
+B. f(x) = (x - 2)^2
+C. f(x) = x(x + 4) + 4
+D. f(x) = x^2 + 8
+Answer: 1 A
+
+Question 2. A circle has radius 5. What is its area?
+A. 10 pi
+B. 25 pi
+C. 50 pi
+D. 100 pi
+Answer: 2 B
+
+Question 3. Which transition best connects two sentences that show a contrast?
+A. Therefore
+B. For example
+C. However
+D. Similarly
+Answer: 3 C
+
+Question 4. A store increases a $40 price by 15%. What is the new price?
+A. $42
+B. $44
+C. $46
+D. $48
+Answer: 4 C
+
+Question 5. Which equation has no solution?
+A. 2x + 3 = 2x + 7
+B. 3x = 12
+C. x - 1 = 5
+D. 4x + 2 = 10
+Answer: 5 A
+
+Question 6. In a passage, which detail would best support the claim that exercise improves focus?
+A. A study found students concentrated longer after walking.
+B. Many people own running shoes.
+C. Gyms are open late in most cities.
+D. Some sports require teams.
+Answer: 6 A
+
+Question 7. If a sample of 80 voters includes 28 voters who prefer Candidate A, what fraction of the sample prefers Candidate A?
+A. 7/20
+B. 7/10
+C. 2/7
+D. 20/7
+Answer: 7 A
+
+Question 8. If sin(theta) = 3/5 in a right triangle, what could be the ratio of the opposite side to the hypotenuse?
+A. 2/5
+B. 3/5
+C. 4/5
+D. 5/3
+Answer: 8 B
